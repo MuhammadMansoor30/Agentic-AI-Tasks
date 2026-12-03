@@ -8,14 +8,14 @@ The main purpose of creating this repository is to learn, explore and experiment
 
 Clone the repository to you local machine using the following command:
 
-git clone <repository-url>
+git clone [git@github.com:MuhammadMansoor30/Agentic-AI-Tasks.git](https://github.com/MuhammadMansoor30/Agentic-AI-Tasks.git)
 
 ### Change directory to the folder you want to run and execute the following commands.
 
 1. Create virtual environment using command: python -m venv venv
 2. Activate the virtual environment using command: venv\Scripts\activate (Windows) and venv\bin\activate (Linux/MacOS)
 3. Install requirements file using command: pip install -r requirements.txt
-4. Run the code using command: python <filename>.py
+4. Run the code using command: python *filename.py*
 
 ### Configuring Environment Variables.
 1. Agentic AI tasks require API Keys and other configurations.
