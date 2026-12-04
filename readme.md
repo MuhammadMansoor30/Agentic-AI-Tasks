@@ -21,7 +21,7 @@ git clone [git@github.com:MuhammadMansoor30/Agentic-AI-Tasks.git](https://github
 1. Agentic AI tasks require API Keys and other configurations.
 2. Create a .env file and add necessary Api keys and configurations as mentioned in the .env.example file.
 
-### Recommendedations.
+### Recommendations.
 
 It is a recommended practice to create a virtual environment for each project to avoid any dependency conflicts.
 
