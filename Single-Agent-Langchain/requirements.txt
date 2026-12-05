@@ -1,8 +1,8 @@
-langchain
-langchain-openai
-langchain-groq
-langchain-community
-langchain-tavily
-python-dotenv
-requests
-streamlit
+langchain==1.5.2
+langchain-openai==1.8.7
+langchain-groq==1.2.1
+langchain-community==0.4.2
+langchain-tavily==0.2.18
+python-dotenv==1.2.4
+requests==2.34.2
+streamlit==1.68.0
