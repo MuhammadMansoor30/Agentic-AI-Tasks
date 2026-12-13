@@ -10,8 +10,6 @@ Clone the repository to you local machine using the following command:
 
 git clone [git@github.com:MuhammadMansoor30/Agentic-AI-Tasks.git](https://github.com/MuhammadMansoor30/Agentic-AI-Tasks.git)
 
-### Change directory to the folder you want to run and execute the following commands.
-
 1. Create virtual environment using command: python -m venv venv
 2. Activate the virtual environment using command: venv\Scripts\activate (Windows) and venv\bin\activate (Linux/MacOS)
 3. Install requirements file using command: pip install -r requirements.txt
@@ -23,7 +21,7 @@ git clone [git@github.com:MuhammadMansoor30/Agentic-AI-Tasks.git](https://github
 
 ### Recommendations.
 
-It is a recommended practice to create a virtual environment for each project to avoid any dependency conflicts.
+It is a recommended practice to create a virtual environment first to avoid any dependency conflicts.
 
 ### License
 
